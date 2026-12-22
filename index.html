@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Swift Link: Fast File Transfer | Tech Ghor IT</title>
+  <meta name="description" content="Download Swift Link: Fast File Transfer v1.0.1 for Windows, macOS, Android, and iPhone. 100% offline, high-speed local network file, app, contact, and SMS transfer powered by Tech Ghor IT." />
+  <link rel="icon" type="image/png" href="logo.png" />
+  <style>
+    :root {
+      --bg-1: #F7FAFD;
+      --bg-2: #EEF4FA;
+      --card: rgba(255, 255, 255, 0.88);
+      --border: #E2ECF6;
+      --text: #0F172A;
+      --muted: #64748B;
+      --blue-1: #3CC7F4;
+      --blue-2: #1A8CFF;
+      --blue-3: #0E63D6;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at 12% 10%, #E7F5FF 0%, transparent 42%),
+                  radial-gradient(circle at 88% 85%, #E4EEFF 0%, transparent 45%),
+                  linear-gradient(150deg, var(--bg-1), var(--bg-2));
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 36px 20px 28px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 920px;
+    }
+
+    .hero {
+      text-align: center;
+      margin-bottom: 34px;
+    }
+
+    .brand-header {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand-logo {
+      width: 68px;
+      height: 68px;
+      display: block;
+      object-fit: contain;
+      flex-shrink: 0;
+      filter: drop-shadow(0 10px 20px rgba(26, 140, 255, 0.24));
+    }
+
+    .title-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    h1 {
+      font-size: clamp(1.6rem, 3.4vw, 2.35rem);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+      color: var(--text);
+    }
+
+    h1 span {
+      font-weight: 600;
+      color: #334155;
+    }
+
+    .version-badge {
+      background: rgba(26, 140, 255, 0.12);
+      color: var(--blue-3);
+      border: 1px solid rgba(26, 140, 255, 0.25);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 999px;
+      letter-spacing: 0.02em;
+      line-height: 1;
+    }
+
+    .subtitle {
+      font-size: 1.02rem;
+      color: var(--muted);
+      max-width: 600px;
+      margin: 0 auto 18px;
+      line-height: 1.55;
+    }
+
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .pill {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1px solid var(--border);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: #334155;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.035);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      margin-bottom: 34px;
+    }
+
+    @media (max-width: 680px) {
+      .grid { grid-template-columns: 1fr; }
+      .brand-logo { width: 56px; height: 56px; }
+    }
+
+    .card {
+      background: var(--card);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.05);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(26, 140, 255, 0.45);
+      box-shadow: 0 18px 38px rgba(26, 140, 255, 0.12);
+    }
+
+    .card-left {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      min-width: 0;
+    }
+
+    .os-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 16px;
+      background: linear-gradient(145deg, #EEF7FF, #FFFFFF);
+      border: 1px solid #DCEBFA;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: var(--blue-2);
+    }
+
+    .os-icon svg {
+      width: 26px;
+      height: 26px;
+      fill: currentColor;
+    }
+
+    .os-info h2 {
+      font-size: 1.12rem;
+      font-weight: 700;
+      margin-bottom: 3px;
+      color: var(--text);
+    }
+
+    .os-info p {
+      font-size: 0.82rem;
+      color: var(--muted);
+      line-height: 1.35;
+    }
+
+    .dl-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 11px 18px;
+      border-radius: 13px;
+      background: linear-gradient(135deg, var(--blue-1), var(--blue-2), var(--blue-3));
+      color: #FFFFFF;
+      font-size: 0.88rem;
+      font-weight: 700;
+      text-decoration: none;
+      white-space: nowrap;
+      box-shadow: 0 8px 18px rgba(26, 140, 255, 0.28);
+      transition: transform 0.16s ease, box-shadow 0.16s ease, filter 0.16s ease;
+    }
+
+    .dl-btn:hover {
+      transform: scale(1.04);
+      box-shadow: 0 10px 22px rgba(14, 99, 214, 0.36);
+      filter: brightness(1.04);
+    }
+
+    .dl-btn svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+
+    footer {
+      text-align: center;
+      padding-top: 8px;
+      font-size: 0.88rem;
+      color: #94A3B8;
+      font-weight: 500;
+    }
+
+    .brand-link {
+      display: inline-block;
+      color: var(--blue-2);
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform 0.16s ease, color 0.16s ease;
+    }
+
+    .brand-link:hover {
+      color: var(--blue-3);
+      text-decoration: none;
+      transform: scale(1.07);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <div class="brand-header">
+        <img src="logo.png" alt="Swift Link Logo" class="brand-logo" />
+        <div class="title-group">
+          <h1>Swift Link: <span>Fast File Transfer</span></h1>
+          <span class="version-badge">v1.0.1</span>
+        </div>
+      </div>
+      <p class="subtitle">
+        100% offline, ultra-fast cross-platform transfer for files, media, apps, contacts, and SMS across Windows, macOS, Android, and iPhone.
+      </p>
+      <div class="pills">
+        <span class="pill">100% Offline LAN</span>
+        <span class="pill">No Internet Required</span>
+        <span class="pill">QR Code Pairing</span>
+        <span class="pill">Unlimited File Size</span>
+      </div>
+    </section>
+
+    <section class="grid" aria-label="Download Swift Link">
+      <!-- 1. Windows -->
+      <article class="card">
+        <div class="card-left">
+          <div class="os-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M3 5.55 10.35 4.5v7.1H3V5.55zm0 12.9 7.35 1.05v-7.1H3v6.05zm8.25 1.18L21 21v-8.6h-9.75v7.23zm0-15.26v7.23H21V3l-9.75 1.37z"/></svg>
+          </div>
+          <div class="os-info">
+            <h2>Windows</h2>
+            <p>Portable Single EXE • No Install<br/>Windows 10 / 11 (64-bit)</p>
+          </div>
+        </div>
+        <a class="dl-btn" href="https://github.com/techghorit/swift-link/releases/download/v1.0.1/SwiftLink.exe">
+          <svg viewBox="0 0 24 24"><path d="M12 16l-5-5h3V4h4v7h3l-5 5zm-7 2h14v2H5v-2z"/></svg>
+          Download
+        </a>
+      </article>
+
+      <!-- 2. macOS -->
+      <article class="card">
+        <div class="card-left">
+          <div class="os-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg>
+          </div>
+          <div class="os-info">
+            <h2>macOS</h2>
+            <p>Mac App Bundle (.zip)<br/>Apple Silicon &amp; Intel Mac</p>
+          </div>
+        </div>
+        <a class="dl-btn" href="https://github.com/techghorit/swift-link/releases/download/v1.0.1/SwiftLink-macOS-v1.0.1.zip">
+          <svg viewBox="0 0 24 24"><path d="M12 16l-5-5h3V4h4v7h3l-5 5zm-7 2h14v2H5v-2z"/></svg>
+          Download
+        </a>
+      </article>
+
+      <!-- 3. Android -->
+      <article class="card">
+        <div class="card-left">
+          <div class="os-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M17.6 9.48l1.84-3.18a.4.4 0 0 0-.14-.55.4.4 0 0 0-.55.14l-1.87 3.24a11.4 11.4 0 0 0-9.76 0L5.25 5.89a.4.4 0 0 0-.55-.14.4.4 0 0 0-.14.55L6.4 9.48A10.7 10.7 0 0 0 1 18.5h22a10.7 10.7 0 0 0-5.4-9.02zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg>
+          </div>
+          <div class="os-info">
+            <h2>Android</h2>
+            <p>Compact APK • Files, Apps &amp; Data<br/>Android 7.0+ (64-bit)</p>
+          </div>
+        </div>
+        <a class="dl-btn" href="https://github.com/techghorit/swift-link/releases/download/v1.0.1/SwiftLink-Android.apk">
+          <svg viewBox="0 0 24 24"><path d="M12 16l-5-5h3V4h4v7h3l-5 5zm-7 2h14v2H5v-2z"/></svg>
+          Download
+        </a>
+      </article>
+
+      <!-- 4. iPhone / iOS -->
+      <article class="card">
+        <div class="card-left">
+          <div class="os-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M15.5 1h-7A2.5 2.5 0 0 0 6 3.5v17A2.5 2.5 0 0 0 8.5 23h7a2.5 2.5 0 0 0 2.5-2.5v-17A2.5 2.5 0 0 0 15.5 1zm-3.5 20.5a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zM16 18H8V4h8v14z"/></svg>
+          </div>
+          <div class="os-info">
+            <h2>iPhone (iOS)</h2>
+            <p>iOS App Package (.ipa)<br/>iOS 14.0+ • QR &amp; Offline Transfer</p>
+          </div>
+        </div>
+        <a class="dl-btn" href="https://github.com/techghorit/swift-link/releases/download/v1.0.1/SwiftLink-iOS-v1.0.1-unsigned.ipa">
+          <svg viewBox="0 0 24 24"><path d="M12 16l-5-5h3V4h4v7h3l-5 5zm-7 2h14v2H5v-2z"/></svg>
+          Download
+        </a>
+      </article>
+    </section>
+
+    <footer>
+      Powered by <a class="brand-link" href="https://techghorit.com" target="_blank" rel="noopener noreferrer">Tech Ghor IT</a>
+    </footer>
+  </main>
+</body>
+</html>
