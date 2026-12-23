@@ -4,8 +4,22 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Swift Link: Fast File Transfer | Tech Ghor IT</title>
-  <meta name="description" content="Download Swift Link: Fast File Transfer v1.0.2 for Windows, macOS, Android, and iPhone. 100% offline, high-speed local network file, app, contact, and SMS transfer powered by Tech Ghor IT." />
+  <meta name="description" content="Download Swift Link: Fast File Transfer v1.0.2 for Windows, macOS, Android, and iPhone. 100% offline, secure, risk-free local network file, app, contact, and SMS transfer powered by Tech Ghor IT." />
   <link rel="icon" type="image/png" href="logo.png" />
+
+  <!-- Social Share Preview (Open Graph & Twitter Card) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://techghorit.github.io/swift-link/" />
+  <meta property="og:title" content="Swift Link: Fast File Transfer | 100% Offline &amp; Secure" />
+  <meta property="og:description" content="Transfer unlimited files, 4K videos, apps, contacts, and SMS offline across Windows, macOS, Android, and iPhone — 100% secure and risk-free. Powered by Tech Ghor IT." />
+  <meta property="og:image" content="https://techghorit.github.io/swift-link/preview.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Swift Link: Fast File Transfer | 100% Offline &amp; Secure" />
+  <meta name="twitter:description" content="Transfer unlimited files, 4K videos, apps, contacts, and SMS offline across Windows, macOS, Android, and iPhone — 100% secure and risk-free." />
+  <meta name="twitter:image" content="https://techghorit.github.io/swift-link/preview.jpg" />
+
   <style>
     :root {
       --bg-1: #F7FAFD;
@@ -19,7 +33,12 @@
       --blue-3: #0E63D6;
     }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+    html, body {
+      overflow-x: hidden;
+      width: 100%;
+    }
 
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
@@ -32,7 +51,7 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 36px 20px 28px;
+      padding: 36px 20px 32px;
       -webkit-font-smoothing: antialiased;
     }
 
@@ -101,7 +120,7 @@
       font-size: 1.02rem;
       color: var(--muted);
       max-width: 600px;
-      margin: 0 auto 18px;
+      margin: 0 auto 20px;
       line-height: 1.55;
     }
 
@@ -113,14 +132,25 @@
     }
 
     .pill {
-      background: rgba(255, 255, 255, 0.85);
-      border: 1px solid var(--border);
-      padding: 7px 14px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: linear-gradient(135deg, var(--blue-1), var(--blue-2), var(--blue-3));
+      color: #FFFFFF;
+      border: none;
+      padding: 8px 15px;
       border-radius: 999px;
-      font-size: 0.84rem;
-      font-weight: 600;
-      color: #334155;
-      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.035);
+      font-size: 0.83rem;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      box-shadow: 0 7px 16px rgba(26, 140, 255, 0.24);
+    }
+
+    .pill svg {
+      width: 14px;
+      height: 14px;
+      fill: currentColor;
+      flex-shrink: 0;
     }
 
     .grid {
@@ -130,8 +160,15 @@
       margin-bottom: 30px;
     }
 
-    @media (max-width: 680px) {
-      .grid { grid-template-columns: 1fr; }
+    @media (max-width: 820px) {
+      .card { padding: 18px 16px; gap: 12px; }
+      .os-icon { width: 46px; height: 46px; border-radius: 14px; }
+      .os-icon svg { width: 23px; height: 23px; }
+      .dl-btn { padding: 10px 14px; font-size: 0.85rem; }
+    }
+
+    @media (max-width: 740px) {
+      .grid { grid-template-columns: 1fr; gap: 14px; }
       .brand-logo { width: 56px; height: 56px; }
     }
 
@@ -226,7 +263,7 @@
     /* Centered YouTube Video Frame */
     .video-section {
       max-width: 720px;
-      margin: 0 auto 30px;
+      margin: 0 auto 38px;
     }
 
     .video-card {
@@ -261,6 +298,269 @@
       height: 100%;
       border: 0;
       display: block;
+    }
+
+    /* FAQ Section */
+    .faq-section {
+      max-width: 820px;
+      margin: 0 auto 36px;
+    }
+
+    .faq-header {
+      text-align: center;
+      margin-bottom: 18px;
+    }
+
+    .faq-header h2 {
+      font-size: clamp(1.3rem, 2.6vw, 1.68rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+
+    .faq-header p {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .faq-filters {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .faq-filter-btn {
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.85);
+      color: #334155;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 7px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .faq-filter-btn:hover {
+      border-color: rgba(26, 140, 255, 0.45);
+      color: var(--blue-3);
+    }
+
+    .faq-filter-btn.active {
+      background: linear-gradient(135deg, var(--blue-1), var(--blue-2), var(--blue-3));
+      color: #FFFFFF;
+      border-color: transparent;
+      box-shadow: 0 6px 14px rgba(26, 140, 255, 0.25);
+    }
+
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+
+    .faq-item {
+      background: var(--card);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 8px 22px rgba(15, 23, 42, 0.04);
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .faq-item.open {
+      border-color: rgba(26, 140, 255, 0.42);
+      box-shadow: 0 12px 28px rgba(26, 140, 255, 0.10);
+    }
+
+    .faq-item.hidden {
+      display: none;
+    }
+
+    .faq-question {
+      width: 100%;
+      background: transparent;
+      border: none;
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      text-align: left;
+      cursor: pointer;
+      color: var(--text);
+      font-family: inherit;
+    }
+
+    .faq-q-left {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      min-width: 0;
+    }
+
+    .faq-tag {
+      flex-shrink: 0;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.02em;
+      background: rgba(26, 140, 255, 0.11);
+      color: var(--blue-3);
+      border: 1px solid rgba(26, 140, 255, 0.22);
+    }
+
+    .faq-q-text {
+      font-size: 0.95rem;
+      font-weight: 700;
+      line-height: 1.4;
+      color: var(--text);
+    }
+
+    .faq-chevron {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: #F1F6FC;
+      color: var(--blue-2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: transform 0.24s ease, background 0.2s ease, color 0.2s ease;
+    }
+
+    .faq-chevron svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+
+    .faq-item.open .faq-chevron {
+      transform: rotate(180deg);
+      background: linear-gradient(135deg, var(--blue-1), var(--blue-2));
+      color: #FFFFFF;
+    }
+
+    .faq-answer-wrap {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.26s ease;
+    }
+
+    .faq-item.open .faq-answer-wrap {
+      grid-template-rows: 1fr;
+    }
+
+    .faq-answer-inner {
+      overflow: hidden;
+    }
+
+    .faq-answer {
+      padding: 0 20px 18px 20px;
+      border-top: 1px solid #EDF3FA;
+      padding-top: 14px;
+      font-size: 0.89rem;
+      color: #334155;
+      line-height: 1.65;
+    }
+
+    .faq-answer p {
+      margin-bottom: 10px;
+    }
+
+    .faq-answer p:last-child {
+      margin-bottom: 0;
+    }
+
+    .step-flow {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      background: #F4F9FF;
+      border: 1px solid #DFEEFC;
+      border-radius: 12px;
+      padding: 11px 13px;
+      margin: 8px 0 10px;
+    }
+
+    .step-chip {
+      display: inline-block;
+      max-width: 100%;
+      overflow-wrap: anywhere;
+      background: #FFFFFF;
+      border: 1px solid #D5E6FA;
+      color: #0F172A;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);
+    }
+
+    .step-arrow {
+      color: var(--blue-2);
+      font-weight: 900;
+      font-size: 0.95rem;
+      user-select: none;
+    }
+
+    .faq-note {
+      font-size: 0.83rem;
+      color: var(--muted);
+      margin-top: 6px;
+    }
+
+    @media (max-width: 560px) {
+      body { padding: 24px 14px 28px; }
+      .hero { margin-bottom: 24px; }
+      .brand-header { gap: 12px; }
+      .subtitle { font-size: 0.94rem; }
+      .pills { gap: 8px; }
+      .pill { padding: 7px 12px; font-size: 0.78rem; }
+      .video-section { margin-bottom: 28px; }
+      .video-card { padding: 8px; border-radius: 18px; }
+      .video-frame { border-radius: 12px; }
+      .faq-filters { gap: 6px; }
+      .faq-filter-btn { padding: 7px 12px; font-size: 0.79rem; min-height: 36px; }
+      .faq-question { padding: 14px 15px; min-height: 48px; }
+      .faq-q-left { flex-direction: column; align-items: flex-start; gap: 6px; }
+      .faq-q-text { font-size: 0.91rem; }
+      .faq-answer { padding: 12px 15px 15px; font-size: 0.86rem; }
+      .step-flow { padding: 9px 10px; gap: 5px; }
+      .step-chip { font-size: 0.79rem; padding: 4px 8px; }
+    }
+
+    @media (max-width: 460px) {
+      .card {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 14px;
+        padding: 18px 16px;
+      }
+      .dl-btn {
+        width: 100%;
+        justify-content: center;
+        padding: 12px 16px;
+        min-height: 44px;
+        font-size: 0.9rem;
+      }
+    }
+
+    @media (hover: none) {
+      .card:hover,
+      .dl-btn:hover,
+      .video-card:hover,
+      .brand-link:hover {
+        transform: none;
+      }
     }
 
     footer {
@@ -300,6 +600,10 @@
         100% offline, ultra-fast cross-platform transfer for files, media, apps, contacts, and SMS across Windows, macOS, Android, and iPhone.
       </p>
       <div class="pills">
+        <span class="pill">
+          <svg viewBox="0 0 24 24"><path d="M12 1 3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-1.2 14.6L7.2 12l1.4-1.4 2.2 2.2 4.6-4.6 1.4 1.4-6 6z"/></svg>
+          100% Secure &amp; Risk-Free
+        </span>
         <span class="pill">100% Offline LAN</span>
         <span class="pill">No Internet Required</span>
         <span class="pill">QR Code Pairing</span>
@@ -350,7 +654,7 @@
           </div>
           <div class="os-info">
             <h2>Android</h2>
-            <p>Compact APK • Files, Apps &amp; Data<br/>Android 7.0+ (64-bit)</p>
+            <p>Universal APK • Files, Apps &amp; Data<br/>Android 7.0+ (64-bit / 32-bit)</p>
           </div>
         </div>
         <a class="dl-btn" href="https://github.com/techghorit/swift-link/releases/download/v1.0.2/SwiftLink-Android.apk">
@@ -392,6 +696,467 @@
       </div>
     </section>
 
+    <!-- FAQ Section -->
+    <section class="faq-section" aria-label="Frequently Asked Questions">
+      <div class="faq-header">
+        <h2>Installation &amp; Setup FAQ</h2>
+        <p>Step-by-step solutions for downloading, installing, and connecting on every device.</p>
+      </div>
+
+      <div class="faq-filters" role="tablist" aria-label="Filter FAQ by platform">
+        <button class="faq-filter-btn active" data-filter="all" type="button">All (15)</button>
+        <button class="faq-filter-btn" data-filter="android" type="button">Android</button>
+        <button class="faq-filter-btn" data-filter="windows" type="button">Windows</button>
+        <button class="faq-filter-btn" data-filter="macos" type="button">macOS</button>
+        <button class="faq-filter-btn" data-filter="ios" type="button">iPhone</button>
+        <button class="faq-filter-btn" data-filter="general" type="button">General</button>
+      </div>
+
+      <div class="faq-list">
+        <!-- 1. Android: Play Protect -->
+        <div class="faq-item" data-category="android">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span class="faq-q-left">
+              <span class="faq-tag">Android</span>
+              <span class="faq-q-text">Google Play Protect blocked the installation — how do I install Swift Link?</span>
+            </span>
+            <span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.41 8.59 12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg></span>
+          </button>
+          <div class="faq-answer-wrap">
+            <div class="faq-answer-inner">
+              <div class="faq-answer">
+                <p>Play Protect shows this warning for apps downloaded directly outside the Play Store. <strong>Quick Option:</strong></p>
+                <div class="step-flow">
+                  <span class="step-chip">Tap "More details" on the popup</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Tap "Install anyway"</span>
+                </div>
+                <p><strong>If "Install anyway" does not appear, temporarily pause Play Protect:</strong></p>
+                <div class="step-flow">
+                  <span class="step-chip">Open Google Play Store</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Tap Profile Icon (Top Right)</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Play Protect</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Settings (Gear Icon)</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Turn OFF "Scan apps with Play Protect"</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Install SwiftLink-Android.apk</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Turn Play Protect back ON</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Android: Unknown Apps -->
+        <div class="faq-item" data-category="android">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span class="faq-q-left">
+              <span class="faq-tag">Android</span>
+              <span class="faq-q-text">Android says "Your phone isn't allowed to install unknown apps" — what should I do?</span>
+            </span>
+            <span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.41 8.59 12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg></span>
+          </button>
+          <div class="faq-answer-wrap">
+            <div class="faq-answer-inner">
+              <div class="faq-answer">
+                <p>Android requires one-time permission to install an APK from your browser or file manager:</p>
+                <div class="step-flow">
+                  <span class="step-chip">Tap "Settings" on the popup</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Turn ON "Allow from this source"</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Tap Back</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Tap "Install"</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Android: Permissions -->
+        <div class="faq-item" data-category="android">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span class="faq-q-left">
+              <span class="faq-tag">Android</span>
+              <span class="faq-q-text">Why does Android ask for Storage, Camera, Location, Contacts, or SMS permissions?</span>
+            </span>
+            <span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.41 8.59 12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg></span>
+          </button>
+          <div class="faq-answer-wrap">
+            <div class="faq-answer-inner">
+              <div class="faq-answer">
+                <p>Every permission is used strictly offline on your own local network — nothing is ever uploaded to any server:</p>
+                <div class="step-flow">
+                  <span class="step-chip">Storage / All Files</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Read &amp; Save Files</span>
+                </div>
+                <div class="step-flow">
+                  <span class="step-chip">Camera</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Scan QR Code to Pair</span>
+                </div>
+                <div class="step-flow">
+                  <span class="step-chip">Nearby Devices / Location</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Find Devices on Local Wi-Fi</span>
+                </div>
+                <div class="step-flow">
+                  <span class="step-chip">Contacts &amp; SMS (Optional)</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Only if you transfer Contacts or SMS</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Android: Saved files location -->
+        <div class="faq-item" data-category="android">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span class="faq-q-left">
+              <span class="faq-tag">Android</span>
+              <span class="faq-q-text">Where are received files saved on my Android phone?</span>
+            </span>
+            <span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.41 8.59 12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg></span>
+          </button>
+          <div class="faq-answer-wrap">
+            <div class="faq-answer-inner">
+              <div class="faq-answer">
+                <p>All received photos, videos, APKs, and documents are saved directly inside your Downloads folder:</p>
+                <div class="step-flow">
+                  <span class="step-chip">Open File Manager / My Files</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Internal Storage</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Download</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">SwiftLink</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. Windows: SmartScreen -->
+        <div class="faq-item" data-category="windows">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span class="faq-q-left">
+              <span class="faq-tag">Windows</span>
+              <span class="faq-q-text">Windows shows "Windows protected your PC" (SmartScreen) — how do I open Swift Link?</span>
+            </span>
+            <span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.41 8.59 12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg></span>
+          </button>
+          <div class="faq-answer-wrap">
+            <div class="faq-answer-inner">
+              <div class="faq-answer">
+                <p>Windows shows this blue screen for new free portable apps published independently. Follow two quick clicks:</p>
+                <div class="step-flow">
+                  <span class="step-chip">Double-click SwiftLink.exe</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Click "More info"</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Click "Run anyway"</span>
+                </div>
+                <p class="faq-note">This only happens once on the first launch.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. Windows: Firewall -->
+        <div class="faq-item" data-category="windows">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span class="faq-q-left">
+              <span class="faq-tag">Windows</span>
+              <span class="faq-q-text">Windows Defender Firewall popup appears — what should I select?</span>
+            </span>
+            <span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.41 8.59 12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg></span>
+          </button>
+          <div class="faq-answer-wrap">
+            <div class="faq-answer-inner">
+              <div class="faq-answer">
+                <p>Allow local network access so your phones and Macs can find your Windows PC over Wi-Fi or Hotspot:</p>
+                <div class="step-flow">
+                  <span class="step-chip">Check "Private networks"</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Check "Public networks"</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Click "Allow access"</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7. Windows: Portable & Downloads -->
+        <div class="faq-item" data-category="windows">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span class="faq-q-left">
+              <span class="faq-tag">Windows</span>
+              <span class="faq-q-text">Do I need to install Swift Link on Windows, and where do received files go?</span>
+            </span>
+            <span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.41 8.59 12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg></span>
+          </button>
+          <div class="faq-answer-wrap">
+            <div class="faq-answer-inner">
+              <div class="faq-answer">
+                <p>No installation is required — <strong>SwiftLink.exe</strong> is a single portable file. Just save it anywhere (like Desktop) and double-click to run.</p>
+                <div class="step-flow">
+                  <span class="step-chip">Open File Explorer</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Downloads</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">SwiftLink</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 8. macOS: Gatekeeper -->
+        <div class="faq-item" data-category="macos">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span class="faq-q-left">
+              <span class="faq-tag">macOS</span>
+              <span class="faq-q-text">macOS says "Swift Link cannot be opened" or "Apple could not verify" — how do I open it?</span>
+            </span>
+            <span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.41 8.59 12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg></span>
+          </button>
+          <div class="faq-answer-wrap">
+            <div class="faq-answer-inner">
+              <div class="faq-answer">
+                <p><strong>Standard method:</strong></p>
+                <div class="step-flow">
+                  <span class="step-chip">Unzip SwiftLink-macOS-v1.0.2.zip</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Drag Swift Link to Applications</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Right-click Swift Link</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Click "Open"</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Click "Open" again</span>
+                </div>
+                <p><strong>On macOS Sequoia / Sonoma if still blocked:</strong></p>
+                <div class="step-flow">
+                  <span class="step-chip">System Settings</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Privacy &amp; Security</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Scroll to Security</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Click "Open Anyway"</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Enter Mac Password</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 9. macOS: Local Network -->
+        <div class="faq-item" data-category="macos">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span class="faq-q-left">
+              <span class="faq-tag">macOS</span>
+              <span class="faq-q-text">macOS asks for "Local Network" permission — should I allow it?</span>
+            </span>
+            <span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.41 8.59 12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg></span>
+          </button>
+          <div class="faq-answer-wrap">
+            <div class="faq-answer-inner">
+              <div class="faq-answer">
+                <p>Yes! Tap <strong>Allow</strong> when prompted so your Mac can discover nearby devices. If you accidentally clicked Don't Allow:</p>
+                <div class="step-flow">
+                  <span class="step-chip">System Settings</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Privacy &amp; Security</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Local Network</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Turn ON Swift Link</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 10. macOS: Apple Silicon & Intel -->
+        <div class="faq-item" data-category="macos">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span class="faq-q-left">
+              <span class="faq-tag">macOS</span>
+              <span class="faq-q-text">Does Swift Link work on both Apple Silicon (M1/M2/M3/M4) and Intel Macs?</span>
+            </span>
+            <span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.41 8.59 12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg></span>
+          </button>
+          <div class="faq-answer-wrap">
+            <div class="faq-answer-inner">
+              <div class="faq-answer">
+                <p>Yes! The macOS package is a Universal Mac App Bundle — it runs natively on both <strong>Apple Silicon (M1–M4)</strong> and <strong>Intel-based Macs</strong> with the exact same download file.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 11. iPhone: Install IPA -->
+        <div class="faq-item" data-category="ios">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span class="faq-q-left">
+              <span class="faq-tag">iPhone</span>
+              <span class="faq-q-text">How do I install the .ipa file on my iPhone (iOS)?</span>
+            </span>
+            <span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.41 8.59 12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg></span>
+          </button>
+          <div class="faq-answer-wrap">
+            <div class="faq-answer-inner">
+              <div class="faq-answer">
+                <p>Because Swift Link is distributed directly as a free <code>.ipa</code> package, install it in under 2 minutes using <strong>Sideloadly</strong> or <strong>AltStore</strong> from a Windows PC or Mac:</p>
+                <div class="step-flow">
+                  <span class="step-chip">Download SwiftLink-iOS .ipa</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Connect iPhone to PC / Mac</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Open Sideloadly or AltStore</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Select .ipa &amp; Sign with Apple ID</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Click Start / Install</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 12. iPhone: Untrusted Developer -->
+        <div class="faq-item" data-category="ios">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span class="faq-q-left">
+              <span class="faq-tag">iPhone</span>
+              <span class="faq-q-text">iPhone shows "Untrusted Developer" when opening Swift Link — how do I fix it?</span>
+            </span>
+            <span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.41 8.59 12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg></span>
+          </button>
+          <div class="faq-answer-wrap">
+            <div class="faq-answer-inner">
+              <div class="faq-answer">
+                <p>After sideloading on iOS, trust your developer profile once in iPhone Settings:</p>
+                <div class="step-flow">
+                  <span class="step-chip">Open iPhone Settings</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">General</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">VPN &amp; Device Management</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Tap your Apple ID</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Tap "Trust"</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Confirm "Trust"</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 13. General: Offline Connection -->
+        <div class="faq-item" data-category="general">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span class="faq-q-left">
+              <span class="faq-tag">General</span>
+              <span class="faq-q-text">How do I transfer files 100% offline with zero internet or mobile data?</span>
+            </span>
+            <span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.41 8.59 12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg></span>
+          </button>
+          <div class="faq-answer-wrap">
+            <div class="faq-answer-inner">
+              <div class="faq-answer">
+                <p><strong>Option 1 (Same Wi-Fi Router — internet not required):</strong></p>
+                <div class="step-flow">
+                  <span class="step-chip">Connect both devices to the same Wi-Fi</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Open Swift Link on both</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Select files &amp; tap Send</span>
+                </div>
+                <p><strong>Option 2 (No Wi-Fi Router — Mobile Hotspot):</strong></p>
+                <div class="step-flow">
+                  <span class="step-chip">Keep Mobile Data OFF</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Turn ON Mobile Hotspot on Phone 1</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Connect Phone 2 / PC / Mac to that Hotspot</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Open Swift Link &amp; Transfer</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 14. General: Nearby Device Not Showing -->
+        <div class="faq-item" data-category="general">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span class="faq-q-left">
+              <span class="faq-tag">General</span>
+              <span class="faq-q-text">My other device is not appearing on the Nearby list — how do I connect instantly?</span>
+            </span>
+            <span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.41 8.59 12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg></span>
+          </button>
+          <div class="faq-answer-wrap">
+            <div class="faq-answer-inner">
+              <div class="faq-answer">
+                <p>Some Wi-Fi routers block automatic discovery, so use <strong>QR Code Pairing</strong> for an instant direct link:</p>
+                <div class="step-flow">
+                  <span class="step-chip">Confirm both devices use the same Wi-Fi / Hotspot</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Open Swift Link on both</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Tap "Show QR" on Receiver</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Tap "Scan QR" on Sender</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Connected Instantly</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 15. General: Safe, Free, Limits -->
+        <div class="faq-item" data-category="general">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span class="faq-q-left">
+              <span class="faq-tag">General</span>
+              <span class="faq-q-text">Is Swift Link 100% safe, risk-free, and is there any file size limit?</span>
+            </span>
+            <span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.41 8.59 12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg></span>
+          </button>
+          <div class="faq-answer-wrap">
+            <div class="faq-answer-inner">
+              <div class="faq-answer">
+                <p><strong>Yes — 100% secure, free, and risk-free.</strong> Swift Link transfers files directly from device to device over your private local network with zero cloud uploads, zero ads, and zero tracking.</p>
+                <div class="step-flow">
+                  <span class="step-chip">No File Size Limit (4K Videos, Large ZIPs)</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Single-Tap Batch Accept</span>
+                  <span class="step-arrow">&rarr;</span>
+                  <span class="step-chip">Full Local Wi-Fi Speed</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <footer>
       Powered by <a class="brand-link" href="https://techghorit.com" target="_blank" rel="noopener noreferrer">Tech Ghor IT</a>
     </footer>
@@ -409,6 +1174,48 @@
       if (videoId) {
         iframe.src = "https://www.youtube.com/embed/" + videoId + "?rel=0";
       }
+    })();
+
+    // Interactive FAQ Accordion
+    (function initFaqAccordion() {
+      const items = document.querySelectorAll(".faq-item");
+      items.forEach(function (item) {
+        const btn = item.querySelector(".faq-question");
+        if (!btn) return;
+        btn.addEventListener("click", function () {
+          const isOpen = item.classList.contains("open");
+          items.forEach(function (other) {
+            other.classList.remove("open");
+            const otherBtn = other.querySelector(".faq-question");
+            if (otherBtn) otherBtn.setAttribute("aria-expanded", "false");
+          });
+          if (!isOpen) {
+            item.classList.add("open");
+            btn.setAttribute("aria-expanded", "true");
+          }
+        });
+      });
+
+      // Platform Filter Tabs
+      const filterBtns = document.querySelectorAll(".faq-filter-btn");
+      filterBtns.forEach(function (filterBtn) {
+        filterBtn.addEventListener("click", function () {
+          const selected = filterBtn.getAttribute("data-filter");
+          filterBtns.forEach(function (b) { b.classList.remove("active"); });
+          filterBtn.classList.add("active");
+
+          items.forEach(function (item) {
+            const cat = item.getAttribute("data-category");
+            const match = selected === "all" || cat === selected;
+            item.classList.toggle("hidden", !match);
+            if (!match) {
+              item.classList.remove("open");
+              const qBtn = item.querySelector(".faq-question");
+              if (qBtn) qBtn.setAttribute("aria-expanded", "false");
+            }
+          });
+        });
+      });
     })();
   </script>
 </body>
